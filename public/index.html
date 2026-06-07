@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>게시판</title>
+</head>
+<body>
+  <h1>게시판</h1>
+
+  <p>
+    <a href="/write.html">글쓰기</a>
+    <a href="/login.html">로그인</a>
+    <a href="/register.html">회원가입</a>
+    <button id="logoutBtn">로그아웃</button>
+  </p>
+
+  <p>
+    정렬:
+    <button onclick="loadPosts('latest', 1)">최신순</button>
+    <button onclick="loadPosts('views', 1)">조회순</button>
+    <button onclick="loadPosts('likes', 1)">좋아요순</button>
+  </p>
+
+  <p>
+    표시 개수:
+    <select id="limitSelect">
+      <option value="10">10개</option>
+      <option value="20">20개</option>
+      <option value="30">30개</option>
+      <option value="40">40개</option>
+      <option value="50">50개</option>
+    </select>
+  </p>
+
+<div id="pagination"></div>
+
+  <table border="1">
+    <thead>
+      <tr>
+        <th>번호</th>
+        <th>제목</th>
+        <th>작성자</th>
+        <th>조회수</th>
+        <th>댓글 수</th>
+        <th>좋아요 수</th>
+        <th>작성일</th>
+      </tr>
+    </thead>
+    <tbody id="postList"></tbody>
+  </table>
+
+  <script src="/js/board.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>

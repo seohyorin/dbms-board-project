@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>상세보기</title>
+</head>
+<body>
+  <h1 id="title"></h1>
+  <p>작성자: <span id="username"></span></p>
+  <p>조회수: <span id="views"></span></p>
+  <p>작성일: <span id="createdAt"></span></p>
+  <hr>
+  <p id="content"></p>
+
+  <button id="likeBtn">👍 좋아요</button>
+  <span id="likeCount">0</span>
+
+  <hr>
+
+  <h2>댓글</h2>
+
+  <form id="commentForm">
+    <input type="text" id="commentContent" placeholder="댓글 내용" required>
+    <button type="submit">댓글 작성</button>
+  </form>
+
+  <ul id="commentList"></ul>
+
+  <button id="deletePostBtn">글 삭제</button>
+  <p><a href="/">목록으로</a></p>
+
+  <script src="/js/detail.js"></script>
+</body>
+</html>
